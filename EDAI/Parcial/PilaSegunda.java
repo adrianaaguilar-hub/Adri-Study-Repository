@@ -1,4 +1,4 @@
-package Parcial;
+package EDAI.Parcial;
 
 public class PilaSegunda {
     private Cola datos;
